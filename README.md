@@ -141,13 +141,6 @@ Product and stock tracking app.
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Vishal-3600&show_icons=true&theme=default&hide_border=true&title_color=4f46e5&icon_color=06b6a4" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishal-3600&layout=compact&theme=default&hide_border=true&title_color=4f46e5" alt="Top languages">
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=90&section=footer" width="100%">
 </p>
