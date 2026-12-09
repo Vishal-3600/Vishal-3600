@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vishal-yadav-02235b331/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:vishalkumaryadav1808@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-06b6a4?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://vishal-3600.github.io/vishalportfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://vishal-3600.github.io/Vishal-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
 
